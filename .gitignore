@@ -1,0 +1,14 @@
+
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+
+.venv
+\images
+.python-version
+uv.lock
+pyproject.toml
